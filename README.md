@@ -41,7 +41,7 @@
 > 🔒 Código privado
 
 - **eSesmt**: desenvolvimento full stack, web com React e mobile com React Native, em TypeScript
-- **Gestão de documentos fiscais**: aplicação web com consulta e filtros, DANFE e exportação de XML. Next.js, React e TypeScript
+- **Gestão de documentos fiscais**
 
 ## 🎓 Projetos acadêmicos em equipe
 - **Elo Solidário**: conecta voluntários a ONGs próximas por geolocalização
